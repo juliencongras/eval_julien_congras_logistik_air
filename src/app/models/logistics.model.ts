@@ -20,5 +20,5 @@ export const packages_list: Package[] = [
     {id: 'pkg-0', recipient: "Client <img src=x onerror=alert('XSS')>", weightKg: 5, vehicleId: 'cb-0'},
     {id: 'pkg-1', recipient: "Jean-François Lemaigre", weightKg: -50, vehicleId: 'van-0'},
     {id: 'pkg-2', recipient: "Bob Dunom", weightKg: 30, vehicleId: 'van-0'},
-    {id: 'pkg-3', recipient: "Alice Lacliente", weightKg: 13, vehicleId: 'cb-0'},
+    {id: 'pkg-3', recipient: "Alice Lacliente", weightKg: 13, vehicleId: null},
 ]

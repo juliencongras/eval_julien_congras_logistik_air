@@ -1,4 +1,5 @@
-import { Component, signal } from '@angular/core';
+import { Component, inject, signal } from '@angular/core';
+import { FleetDispatchService } from './services/fleet-dispatch.service';
 
 @Component({
   imports: [],
@@ -8,4 +9,8 @@ import { Component, signal } from '@angular/core';
 })
 export class App {
   protected readonly title = signal('logistik-air');
+  readonly injectedDispatchService = inject(FleetDispatchService);
+
+  packagesLeftNumber = this.injectedDispatchService.remainingPkgsLeft;
+  totalWeight = this.injectedDispatchService.vicltotalWeight;
 }
