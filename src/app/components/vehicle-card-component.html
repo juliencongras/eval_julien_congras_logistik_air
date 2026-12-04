@@ -1,0 +1,9 @@
+<div>
+    <p>{{ vicl.name }}</p>
+    <p>Charge maximale : {{ vicl.maxWeight }} kg</p>
+
+    @for (pkg of pkgsList(); track pkg.id) {
+        <p>{{ pkg.id }}</p>
+        <button class="btn" (click)="onRemoveClick(pkg.id)">Retirer</button>
+    }
+</div>
