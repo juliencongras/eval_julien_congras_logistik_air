@@ -41,6 +41,7 @@ export class FleetDispatchService {
 
     readonly vicltotalWeight = computed(() => {
         this.checkPackages();
+        
         const currentPackages = this.packages_sign();
         let totalweight = 0;
 

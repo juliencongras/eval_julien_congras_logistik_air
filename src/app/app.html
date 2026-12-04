@@ -1,4 +1,28 @@
 <main class="main">
   <p>Collis à affecter : {{ packagesLeftNumber() }}</p>
   <p>Poids total : {{ totalWeight() }}</p>
+
+  <div>
+    <h2>Véhicules</h2>
+    @for (vicl of vehiclesList(); track vicl.id){
+    <div>
+      <p>{{ vicl.name }}</p>
+      <p>Charge maximale : {{ vicl.maxWeight }} kg</p>
+    </div>
+    }
+
+    <h2>Colis non affectés</h2>
+    @for (pkg of pkgsList(); track pkg.id){
+      @if (!pkg.vehicleId){
+    <div class="flex">
+      <p>{{ pkg.id }}</p>
+      <p>{{ pkg.recipient }}</p>
+      <p>{{ pkg.weightKg }} kg</p>
+      @for (vicl of vehiclesList(); track vicl.id){
+      <button class="btn">{{ vicl.name }}</button>
+      }
+    </div>
+      }
+    }
+  </div>
 </main>

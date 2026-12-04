@@ -13,4 +13,6 @@ export class App {
 
   packagesLeftNumber = this.injectedDispatchService.remainingPkgsLeft;
   totalWeight = this.injectedDispatchService.vicltotalWeight;
+  vehiclesList = this.injectedDispatchService.vehicles_sign;
+  pkgsList = this.injectedDispatchService.packages_sign
 }
